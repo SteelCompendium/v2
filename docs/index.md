@@ -9,6 +9,10 @@ _A searchable, linkable reference for the **Draw Steel** TTRPG — curated by Xe
 _The Draw Steel Compendium is an independent product published under the [DRAW STEEL Creator License](https://www.mcdmproductions.com/draw-steel-creator-license) and is not
 affiliated with MCDM Productions, LLC. DRAW STEEL © 2025 MCDM Productions, LLC._
 
+<div class="sc-notice" role="note" markdown>
+**The Steel Compendium is no longer actively developed.** Thank you to everyone who used it, reported issues, and contributed along the way.
+</div>
+
 ---
 
 Welcome to the Steel Compendium! This site includes the full Draw Steel Rules and Monsters book organized for different reading styles.
