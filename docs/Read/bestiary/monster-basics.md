@@ -303,7 +303,7 @@ Unless otherwise specified, a creature or object summoned into a combat encounte
 
 #### Creatures Who Heal Via Damage
 
-Some creatures have abilities that deal damage and allow the creautre using the ability to regain Stamina equal to the damage dealt. Unless otherwise specified, if this ability deals damage to multiple targets, the creature only regains Stamina equal to one instance of the damage, not the total damage dealt to all targets.
+Some creatures have abilities that deal damage and allow the creature using the ability to regain Stamina equal to the damage dealt. Unless otherwise specified, if this ability deals damage to multiple targets, the creature only regains Stamina equal to one instance of the damage, not the total damage dealt to all targets.
 
 #### Harmless Creatures
 

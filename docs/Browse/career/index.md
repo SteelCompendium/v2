@@ -31,7 +31,7 @@
     <div class="sc-card__stat"><div class="v">+1</div><div class="l">Wealth</div></div>
   </div>
   <div class="sc-card__line"><b>Skills</b> One skill from the <a href="../skill/interpersonal/">interpersonal skill group</a> and one skill from the <a href="../skill/lore/">lore group</a> (<em>Quick Build:</em> <a href="../skill/interpersonal/brag/">Brag</a>, <a href="../skill/lore/society/">Society</a>.)</div>
-  <div class="sc-card__line"><b>Perk</b> One lore perk (<em>Quick Build:</em> I've Read About This Place.)</div>
+  <div class="sc-card__line"><b>Perk</b> One lore perk (<em>Quick Build:</em> <a href="../perk/ive-read-about-this-place/">I've Read About This Place</a>.)</div>
 </div>
 <div class="sc-card sc-fil">
   <a class="sc-card__link" href="artisan/" aria-label="Artisan"></a>
@@ -151,7 +151,7 @@
     <div class="sc-card__stat"><div class="v">—</div><div class="l">Wealth</div></div>
   </div>
   <div class="sc-card__line"><b>Skills</b> The <a href="../skill/exploration/endurance/">Endurance</a> skill (from the <a href="../skill/exploration/">exploration skill group</a>), plus two skills from either the <a href="../skill/crafting/">crafting group</a> or the <a href="../skill/exploration/">exploration group</a> (<em>Quick Build:</em> <a href="../skill/crafting/blacksmithing/">Blacksmithing</a>, <a href="../skill/exploration/endurance/">Endurance</a>, <a href="../skill/exploration/lift/">Lift</a>.)</div>
-  <div class="sc-card__line"><b>Perk</b> One exploration perk (<em>Quick Build:</em> Brawny.)</div>
+  <div class="sc-card__line"><b>Perk</b> One exploration perk (<em>Quick Build:</em> <a href="../perk/brawny/">Brawny</a>.)</div>
 </div>
 <div class="sc-card sc-fil">
   <a class="sc-card__link" href="mages-apprentice/" aria-label="Mage&#39;s Apprentice"></a>
@@ -226,7 +226,7 @@
     <div class="sc-card__stat"><div class="v">—</div><div class="l">Wealth</div></div>
   </div>
   <div class="sc-card__line"><b>Skills</b> Swim (from the <a href="../skill/exploration/">exploration skill group</a>), plus two more skills from the <a href="../skill/exploration/">exploration group</a> (<em>Quick Build:</em> <a href="../skill/exploration/climb/">Climb</a>, <a href="../skill/exploration/gymnastics/">Gymnastics</a>, <a href="../skill/exploration/swim/">Swim</a>.)</div>
-  <div class="sc-card__line"><b>Perk</b> One exploration perk (<em>Quick Build:</em> Put Your Back Into It!)</div>
+  <div class="sc-card__line"><b>Perk</b> One exploration perk (<em>Quick Build:</em> <a href="../perk/put-your-back-into-it/">Put Your Back Into It!</a>)</div>
 </div>
 <div class="sc-card sc-fil">
   <a class="sc-card__link" href="soldier/" aria-label="Soldier"></a>
@@ -241,7 +241,7 @@
     <div class="sc-card__stat"><div class="v">—</div><div class="l">Wealth</div></div>
   </div>
   <div class="sc-card__line"><b>Skills</b> One skill from the <a href="../skill/exploration/">exploration skill group</a> and one skill from the <a href="../skill/intrigue/">intrigue group</a> (<em>Quick Build:</em> <a href="../skill/intrigue/alertness/">Alertness</a>, <a href="../skill/exploration/endurance/">Endurance</a>.)</div>
-  <div class="sc-card__line"><b>Perk</b> One exploration perk (<em>Quick Build:</em> Teamwork.)</div>
+  <div class="sc-card__line"><b>Perk</b> One exploration perk (<em>Quick Build:</em> <a href="../perk/teamwork/">Teamwork</a>.)</div>
 </div>
 <div class="sc-card sc-fil">
   <a class="sc-card__link" href="warden/" aria-label="Warden"></a>

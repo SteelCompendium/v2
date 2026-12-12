@@ -9,7 +9,6 @@ effects:
     - effect: You ignore any effects associated with the damage that triggered your [In All This Confusion](../level-1/in-all-this-confusion.md) ability. Before you [teleport](../../../../movement/teleport.md), you can make a [free strike](../../../common/main-actions/free-strike.md) against a creature who damaged you to trigger [In All This Confusion](../level-1/in-all-this-confusion.md). After you [teleport](../../../../movement/teleport.md), you can spend a [Recovery](../../../../rule/health/recoveries.md).
       name: Effect
 flavor: Your foe made a big mistake.
-keywords: []
 level: "2"
 name: Too Slow
 scc: mcdm.heroes.v1/feature.ability.shadow.level-2/too-slow

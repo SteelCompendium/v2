@@ -24,7 +24,6 @@ speed: 5
 stability: 0
 stamina: "220"
 type: statblock
-weaknesses: []
 ---
 
 # Rival Summoner

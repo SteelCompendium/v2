@@ -5,6 +5,7 @@ search:
   boost: 2
 flavor: A supernatural spirit who has taken the form of a specific small animal or animated object has chosen to be your familiar—or to adopt you as their familiar.
 name: Familiar
+perk_group: Supernatural
 scc: mcdm.heroes.v1/perk/familiar
 type: perk
 ---

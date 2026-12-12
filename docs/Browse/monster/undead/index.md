@@ -89,7 +89,7 @@ Most undead speak (or at least understand) the languages they knew in life.
 
 ### Bonecage
 
-The weakness of many undead minions means that necromancers at war often find themselves shy of corpses when their forces lose more numbers than they slay. The bonecage offers a horrifi c solutio n t o thi problem. This hulking creature made from giants' bones is structured like a massive cage that they can cram dead and near-dead corpses into. Trawling the scenes of great battles, the bonecage fills themself with the fallen, stealing them away for ill purposes. Of course, when no mass casualty site presents itself, the bonecage is more than capable of making corpses of their own.
+The weakness of many undead minions means that necromancers at war often find themselves shy of corpses when their forces lose more numbers than they slay. The bonecage offers a horrific solution to this problem. This hulking creature made from giants' bones is structured like a massive cage that they can cram dead and near-dead corpses into. Trawling the scenes of great battles, the bonecage fills themself with the fallen, stealing them away for ill purposes. Of course, when no mass casualty site presents itself, the bonecage is more than capable of making corpses of their own.
 
 ### Lithgekh
 

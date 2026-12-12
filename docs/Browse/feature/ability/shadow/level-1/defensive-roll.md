@@ -10,7 +10,6 @@ effects:
     - cost: Spend 1 Insight
       effect: The [potency](../../../../rule/character/potency.md) of any effects associated with the damage are reduced by 1 for you.
 flavor: When an enemy attacks, you roll with the impact to reduce the harm.
-keywords: []
 level: "1"
 name: Defensive Roll
 scc: mcdm.heroes.v1/feature.ability.shadow.level-1/defensive-roll

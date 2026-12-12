@@ -23,7 +23,6 @@ speed: 7
 stability: 0
 stamina: SPECIAL
 type: statblock
-weaknesses: []
 ---
 
 # Celestial Attendant

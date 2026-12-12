@@ -25,7 +25,6 @@ size: "2"
 speed: 4
 stamina: 5 | 5 | 5
 type: statblock
-weaknesses: []
 ---
 
 # Principle of the Swamp

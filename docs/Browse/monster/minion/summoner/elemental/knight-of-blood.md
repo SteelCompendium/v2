@@ -26,7 +26,6 @@ size: 1L
 speed: 6
 stamina: 16 | 16
 type: statblock
-weaknesses: []
 ---
 
 # Knight of Blood

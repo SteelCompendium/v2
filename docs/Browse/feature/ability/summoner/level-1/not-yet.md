@@ -11,7 +11,6 @@ effects:
       name: Effect
 feature_source: summoner
 flavor: I command you to not die.
-keywords: []
 level: "1"
 name: Not Yet!
 scc: mcdm.summoner.v1/feature.ability.summoner.level-1/not-yet

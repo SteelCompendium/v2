@@ -59,22 +59,22 @@ Complications are presented in alphabetical order.
 | 18   | [Curse of Poverty](../../Browse/complication/curse-of-poverty.md)                   | 68   | [Raised by Beasts](../../Browse/complication/raised-by-beasts.md)           |
 | 19   | [Curse of Punishment](../../Browse/complication/curse-of-punishment.md)                | 69   | [Refugee](../../Browse/complication/refugee.md)                    |
 | 20   | [Curse of Stone](../../Browse/complication/curse-of-stone.md)                     | 70   | [Rival](../../Browse/complication/rival.md)                      |
-| 21   | [Cursed Weapon](../../Browse/complication/cursed-weapon.md)                      | 71   | Rogue [Talent](../../Browse/class/talent.md)               |
+| 21   | [Cursed Weapon](../../Browse/complication/cursed-weapon.md)                      | 71   | [Rogue Talent](../../Browse/complication/rogue-talent.md)               |
 | 22   | [Disgraced](../../Browse/complication/disgraced.md)                          | 72   | [Runaway](../../Browse/complication/runaway.md)                    |
 | 23   | [Dragon Dreams](../../Browse/complication/dragon-dreams.md)                      | 73   | [Searching for a Cure](../../Browse/complication/searching-for-a-cure.md)       |
 | 24   | [Elemental Inside](../../Browse/complication/elemental-inside.md)                   | 74   | [Secret Identity](../../Browse/complication/secret-identity.md)            |
 | 25   | [Evanesceria](../../Browse/complication/evanesceria.md)                        | 75   | [Secret Twin](../../Browse/complication/secret-twin.md)                |
-| 26   | [Exile](../../Browse/complication/exile.md)                              | 76   | Self-Taught                |
+| 26   | [Exile](../../Browse/complication/exile.md)                              | 76   | [Self-Taught](../../Browse/complication/self-taught.md) |
 | 27   | [Fallen Immortal](../../Browse/complication/fallen-immortal.md)                    | 77   | [Sewer Folk](../../Browse/complication/sewer-folk.md)                 |
 | 28   | [Famous Relative](../../Browse/complication/famous-relative.md)                    | 78   | [Shadow Born](../../Browse/complication/shadow-born.md)                |
 | 29   | [Feytouched](../../Browse/complication/feytouched.md)                         | 79   | [Shared Spirit](../../Browse/complication/shared-spirit.md)              |
 | 30   | [Fiery Ideal](../../Browse/complication/fiery-ideal.md)                        | 80   | [Shattered Legacy](../../Browse/complication/shattered-legacy.md)           |
 | 31   | [Fire and Chaos](../../Browse/complication/fire-and-chaos.md)                     | 81   | [Shipwrecked](../../Browse/complication/shipwrecked.md)                |
-| 32   | [Following in the Footsteps](../../Browse/complication/following-in-the-footsteps.md)         | 82   | Sibling's Shield           |
+| 32   | [Following in the Footsteps](../../Browse/complication/following-in-the-footsteps.md)         | 82   | [Sibling's Shield](../../Browse/complication/siblings-shield.md) |
 | 33   | [Forbidden Romance](../../Browse/complication/forbidden-romance.md)                  | 83   | [Silent Sentinel](../../Browse/complication/silent-sentinel.md)            |
 | 34   | [Frostheart](../../Browse/complication/frostheart.md)                         | 84   | [Slight Case of Lycanthropy](../../Browse/complication/slight-case-of-lycanthropy.md) |
 | 35   | [Getting Too Old for This](../../Browse/complication/getting-too-old-for-this.md)           | 85   | [Stolen Face](../../Browse/complication/stolen-face.md)                |
-| 36   | Gnoll-Mauled                       | 86   | [Strange Inheritance](../../Browse/complication/strange-inheritance.md)        |
+| 36   | [Gnoll-Mauled](../../Browse/complication/gnoll-mauled.md) | 86   | [Strange Inheritance](../../Browse/complication/strange-inheritance.md)        |
 | 37   | [Greening](../../Browse/complication/greening.md)                           | 87   | [Stripped of Rank](../../Browse/complication/stripped-of-rank.md)           |
 | 38   | [Grifter](../../Browse/complication/grifter.md)                            | 88   | [Thrill Seeker](../../Browse/complication/thrill-seeker.md)              |
 | 39   | [Grounded](../../Browse/complication/grounded.md)                           | 89   | [Vampire Scion](../../Browse/complication/vampire-scion.md)              |
@@ -85,7 +85,7 @@ Complications are presented in alphabetical order.
 | 44   | [Hunter](../../Browse/complication/hunter.md)                             | 94   | [War Dog Collar](../../Browse/complication/war-dog-collar.md)             |
 | 45   | [Indebted](../../Browse/complication/indebted.md)                           | 95   | [War of Assassins](../../Browse/complication/war-of-assassins.md)           |
 | 46   | [Infernal Contract](../../Browse/complication/infernal-contract.md)                  | 96   | [Ward](../../Browse/complication/ward.md)                       |
-| 47   | [Infernal Contract](../../Browse/complication/infernal-contract.md)... But, Like, Bad | 97   | [Waterborn](../../Browse/complication/waterborn.md)                  |
+| 47   | [Infernal Contract... But, Like, Bad](../../Browse/complication/infernal-contract-but-like-bad.md) | 97   | [Waterborn](../../Browse/complication/waterborn.md)                  |
 | 48   | [Ivory Tower](../../Browse/complication/ivory-tower.md)                        | 98   | [Wodewalker](../../Browse/complication/wodewalker.md)                 |
 | 49   | [Lifebonded](../../Browse/complication/lifebonded.md)                         | 99   | [Wrathful Spirit](../../Browse/complication/wrathful-spirit.md)            |
 | 50   | [Lightning Soul](../../Browse/complication/lightning-soul.md)                     | 100  | [Wrongly Imprisoned](../../Browse/complication/wrongly-imprisoned.md)         |
@@ -129,7 +129,7 @@ Complications are presented in alphabetical order.
 | 33   | [Forbidden Romance](../../Browse/complication/forbidden-romance.md)                  |
 | 34   | [Frostheart](../../Browse/complication/frostheart.md)                         |
 | 35   | [Getting Too Old for This](../../Browse/complication/getting-too-old-for-this.md)           |
-| 36   | Gnoll-Mauled                       |
+| 36   | [Gnoll-Mauled](../../Browse/complication/gnoll-mauled.md) |
 | 37   | [Greening](../../Browse/complication/greening.md)                           |
 | 38   | [Grifter](../../Browse/complication/grifter.md)                            |
 | 39   | [Grounded](../../Browse/complication/grounded.md)                           |
@@ -140,7 +140,7 @@ Complications are presented in alphabetical order.
 | 44   | [Hunter](../../Browse/complication/hunter.md)                             |
 | 45   | [Indebted](../../Browse/complication/indebted.md)                           |
 | 46   | [Infernal Contract](../../Browse/complication/infernal-contract.md)                  |
-| 47   | [Infernal Contract](../../Browse/complication/infernal-contract.md)... But, Like, Bad |
+| 47   | [Infernal Contract... But, Like, Bad](../../Browse/complication/infernal-contract-but-like-bad.md) |
 | 48   | [Ivory Tower](../../Browse/complication/ivory-tower.md)                        |
 | 49   | [Lifebonded](../../Browse/complication/lifebonded.md)                         |
 | 50   | [Lightning Soul](../../Browse/complication/lightning-soul.md)                     |
@@ -164,18 +164,18 @@ Complications are presented in alphabetical order.
 | 68   | [Raised by Beasts](../../Browse/complication/raised-by-beasts.md)                   |
 | 69   | [Refugee](../../Browse/complication/refugee.md)                            |
 | 70   | [Rival](../../Browse/complication/rival.md)                              |
-| 71   | Rogue [Talent](../../Browse/class/talent.md)                       |
+| 71   | [Rogue Talent](../../Browse/complication/rogue-talent.md)                       |
 | 72   | [Runaway](../../Browse/complication/runaway.md)                            |
 | 73   | [Searching for a Cure](../../Browse/complication/searching-for-a-cure.md)               |
 | 74   | [Secret Identity](../../Browse/complication/secret-identity.md)                    |
 | 75   | [Secret Twin](../../Browse/complication/secret-twin.md)                        |
-| 76   | Self-Taught                        |
+| 76   | [Self-Taught](../../Browse/complication/self-taught.md) |
 | 77   | [Sewer Folk](../../Browse/complication/sewer-folk.md)                         |
 | 78   | [Shadow Born](../../Browse/complication/shadow-born.md)                        |
 | 79   | [Shared Spirit](../../Browse/complication/shared-spirit.md)                      |
 | 80   | [Shattered Legacy](../../Browse/complication/shattered-legacy.md)                   |
 | 81   | [Shipwrecked](../../Browse/complication/shipwrecked.md)                        |
-| 82   | Sibling's Shield                   |
+| 82   | [Sibling's Shield](../../Browse/complication/siblings-shield.md) |
 | 83   | [Silent Sentinel](../../Browse/complication/silent-sentinel.md)                    |
 | 84   | [Slight Case of Lycanthropy](../../Browse/complication/slight-case-of-lycanthropy.md)         |
 | 85   | [Stolen Face](../../Browse/complication/stolen-face.md)                        |

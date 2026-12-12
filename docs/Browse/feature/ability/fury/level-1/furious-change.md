@@ -10,7 +10,6 @@ effects:
     - cost: Spend 1 Ferocity
       effect: If you are not [dying](../../../../rule/health/dying.md), you can spend a [Recovery](../../../../rule/health/recoveries.md).
 flavor: In your anger, you revert to a more bestial form.
-keywords: []
 level: "1"
 name: Furious Change
 scc: mcdm.heroes.v1/feature.ability.fury.level-1/furious-change

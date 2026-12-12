@@ -24,7 +24,6 @@ speed: 5
 stability: 2
 stamina: SPECIAL
 type: statblock
-weaknesses: []
 ---
 
 # Demon Lord's Aspect

@@ -5,7 +5,6 @@ agility: 2
 cost: 1 essence per minion summoned
 flavor: Razors appear to be a diminutive variant of the ruinant demon. Their bodies are swift, tumbling mounds of scarred flesh and deadly claws.
 free_strike: 1
-immunities: []
 intuition: -1
 keywords:
     - Abyssal

@@ -6,7 +6,6 @@ cost: 7 essence for two minions
 flavor: It's difficult to identify the base nature of a vicisittante apart from an ever-changing mass of burning flesh. Any surface they touch immediately scars as the demon leaves parts of themselves behind.
 free_strike: 7
 free_strike_damage_type: Psychic
-immunities: []
 intuition: 0
 keywords:
     - Abyssal

@@ -24,7 +24,6 @@ speed: 5
 stability: 5
 stamina: 10 | 10 | 10
 type: statblock
-weaknesses: []
 ---
 
 # Ceaseless Mournling

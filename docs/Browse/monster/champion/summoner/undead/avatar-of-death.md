@@ -24,7 +24,6 @@ speed: 6
 stability: 3
 stamina: SPECIAL
 type: statblock
-weaknesses: []
 ---
 
 # Avatar of Death

@@ -10,7 +10,6 @@ effects:
     - cost: Spend 1 Ferocity
       effect: If the damage has any [potency](../../../../rule/character/potency.md) effects associated with it, the [potency](../../../../rule/character/potency.md) is reduced by 1 for you.
 flavor: You are as elusive as a hummingbird.
-keywords: []
 level: "1"
 name: Unearthly Reflexes
 scc: mcdm.heroes.v1/feature.ability.fury.level-1/unearthly-reflexes

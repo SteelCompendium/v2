@@ -24,7 +24,6 @@ speed: 6
 stability: 0
 stamina: 16 | 16
 type: statblock
-weaknesses: []
 ---
 
 # Pixie Belladonix

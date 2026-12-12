@@ -3,7 +3,6 @@ printing: "1.0"
 printing_book: "The Summoner"
 agility: 3
 free_strike: 8
-immunities: []
 intuition: -1
 keywords:
     - Abyssal

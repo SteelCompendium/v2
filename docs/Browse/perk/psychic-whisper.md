@@ -5,6 +5,7 @@ search:
   boost: 2
 flavor: You have the following ability.
 name: Psychic Whisper
+perk_group: Supernatural
 scc: mcdm.heroes.v1/perk/psychic-whisper
 type: perk
 ---

@@ -5,6 +5,7 @@ search:
   boost: 2
 flavor: You have the following ability.
 name: Arcane Trick
+perk_group: Supernatural
 scc: mcdm.heroes.v1/perk/arcane-trick
 type: perk
 ---
