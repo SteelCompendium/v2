@@ -395,7 +395,7 @@ She blushed in spite of herself and raised her own glass in a toast. "You silver
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Devil Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> Beast Legs, Impressive Horns.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/devil/beast-legs/">Beast Legs</a>, <a href="../../../Browse/feature/trait/devil/impressive-horns/">Impressive Horns</a>.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Barbed Tail</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">1 Point</div></div></header>
@@ -551,7 +551,7 @@ The [dragon knight](../../Browse/ancestry/dragon-knight.md) looked at the people
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Dragon Knight Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/ability/dragon-knight/dragon-breath/">Dragon Breath</a>, Prismatic Scales.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/dragon-knight/dragon-breath/">Dragon Breath</a>, <a href="../../../Browse/feature/trait/dragon-knight/prismatic-scales/">Prismatic Scales</a>.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Draconian Guard</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">1 Point</div></div></header>
@@ -766,7 +766,7 @@ John was grinning madly at Embers. She held up three fingers.
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Dwarf Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> Grounded, Spark Off Your Skin.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/dwarf/grounded/">Grounded</a>, <a href="../../../Browse/feature/trait/dwarf/spark-off-your-skin/">Spark Off Your Skin</a>.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Great Fortitude</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">2 Points</div></div></header>
@@ -908,7 +908,7 @@ Jeremy turned to Dade. "I feel like we're in a dream," he whispered. "You are!" 
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Wode Elf Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> Swift, Otherworldly Grace.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/wode-elf/swift/">Swift</a>, <a href="../../../Browse/feature/trait/wode-elf/otherworldly-grace/">Otherworldly Grace</a>.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Forest Walk</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">1 Point</div></div></header>
@@ -1063,7 +1063,7 @@ Llyander put their hands on their hips and regarded the children. "Not bad for y
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased High Elf Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> High Senses, Otherworldly Grace.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/high-elf/high-senses/">High Senses</a>, <a href="../../../Browse/feature/trait/high-elf/otherworldly-grace/">Otherworldly Grace</a>.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Glamor of Terror</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">2 Points</div></div></header>
@@ -1225,7 +1225,7 @@ Ardashir grinned. "Strength alone is not enough." He assumed a fighting pose, ha
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Hakaan Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> Doomsight, Forceful.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/hakaan/doomsight/">Doomsight</a>, <a href="../../../Browse/feature/trait/hakaan/forceful/">Forceful</a>.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">All Is a Feather</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">1 Point</div></div></header>
@@ -1327,7 +1327,7 @@ Some of your names, I will see written in future textbooks. But some of your nam
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Human Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> Perseverance, Staying Power.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/human/perseverance/">Perseverance</a>, <a href="../../../Browse/feature/trait/human/staying-power/">Staying Power</a>.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Can&#39;t Take Hold</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">1 Point</div></div></header>
@@ -1481,7 +1481,7 @@ John offered his hand. Revile shook it and then held it.
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Memonek Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 4 ancestry points to spend on the following traits. (<em>Quick Build:</em> Lightning Nimbleness, Nonstop.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 4 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/memonek/lightning-nimbleness/">Lightning Nimbleness</a>, <a href="../../../Browse/feature/trait/memonek/nonstop/">Nonstop</a>.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">I Am Law</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">1 Point</div></div></header>
@@ -1675,7 +1675,7 @@ Khorva shook her head. "[Orcs](../../Browse/ancestry/orc.md) have no great love 
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Orc Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> Glowing <a href="../../../Browse/rule/health/recoveries/">Recovery</a>, Grounded.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/orc/glowing-recovery/">Glowing Recovery</a>, <a href="../../../Browse/feature/trait/orc/grounded/">Grounded</a>.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Bloodfire Rush</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">1 Point</div></div></header>
@@ -1870,7 +1870,7 @@ The [dragon knight](../../Browse/ancestry/dragon-knight.md) stared at them for a
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Polder Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 4 ancestry points to spend on the following traits. (<em>Quick Build:</em> Corruption Immunity, Fearless, Graceful Retreat.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 4 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/polder/corruption-immunity/">Corruption Immunity</a>, <a href="../../../Browse/feature/trait/polder/fearless/">Fearless</a>, <a href="../../../Browse/feature/trait/polder/graceful-retreat/">Graceful Retreat</a>.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Corruption Immunity</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">1 Point</div></div></header>
@@ -2005,7 +2005,7 @@ Lady Filliamo shrugged. "I'm a knight of the church. Jurisdiction's for the city
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Revenant Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 2 ancestry points to spend on the following traits, or 3 ancestry points if your <a href="../../../Browse/rule/character/size/">size</a> is 1S. (<em>Quick Build:</em> Bloodless, plus Undead Influence if <a href="../../../Browse/rule/character/size/">size</a> 1S.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 2 ancestry points to spend on the following traits, or 3 ancestry points if your <a href="../../../Browse/rule/character/size/">size</a> is 1S. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/revenant/bloodless/">Bloodless</a>, plus <a href="../../../Browse/feature/trait/revenant/undead-influence/">Undead Influence</a> if <a href="../../../Browse/rule/character/size/">size</a> 1S.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Bloodless</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">2 Points</div></div></header>
@@ -2184,7 +2184,7 @@ John hadn't hesitated, he'd already drawn his sword and falchion. "All right, yo
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Time Raider Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> Beyondsight, Psionic Gift with <a href="../../../Browse/feature/ability/time-raider/psionic-bolt/">Psionic Bolt</a>.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 3 ancestry points to spend on the following traits. (<em>Quick Build:</em> <a href="../../../Browse/feature/trait/time-raider/beyondsight/">Beyondsight</a>, <a href="../../../Browse/feature/trait/time-raider/psionic-gift/">Psionic Gift</a> with <a href="../../../Browse/feature/ability/time-raider/psionic-bolt/">Psionic Bolt</a>.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Beyondsight</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">1 Point</div></div></header>

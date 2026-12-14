@@ -101,7 +101,7 @@ Lady Filliamo shrugged. "I'm a knight of the church. Jurisdiction's for the city
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Purchased Revenant Traits</h3></div></div><div class="sc-head__rail sc-head__col--right"></div></header>
 <div class="sc-trait__body">
-<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 2 ancestry points to spend on the following traits, or 3 ancestry points if your <a href="../../rule/character/size/">size</a> is 1S. (<em>Quick Build:</em> Bloodless, plus Undead Influence if <a href="../../rule/character/size/">size</a> 1S.)</p>
+<p class="sc-trait__leadin"><span class="sc-trait__dia"></span>You have 2 ancestry points to spend on the following traits, or 3 ancestry points if your <a href="../../rule/character/size/">size</a> is 1S. (<em>Quick Build:</em> <a href="../../feature/trait/revenant/bloodless/">Bloodless</a>, plus <a href="../../feature/trait/revenant/undead-influence/">Undead Influence</a> if <a href="../../rule/character/size/">size</a> 1S.)</p>
 <div class="sc-trait__nest">
 <section class="sc-trait" data-action="trait">
 <header class="sc-head"><div class="sc-head__stack"><div class="sc-head__col sc-head__col--left"><h3 class="sc-head__slot sc-head__left-primary sc-head__slot--line">Bloodless</h3></div></div><div class="sc-head__rail sc-head__col--right"><div class="sc-head__slot sc-head__right-primary sc-head__slot--mini">2 Points</div></div></header>
