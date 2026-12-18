@@ -525,8 +525,8 @@ th:empty {
     font-size: 0.64rem;
 }
 
-/* Home-page status notice (.sc-notice in docs/index.md): the project is no longer
-   actively developed (2026-11-27). Subtle on purpose: muted ink on the light surface,
+/* Home-page status notice (.sc-notice in docs/index.md): the AI disclosure
+   banner (2026-12-18). Subtle on purpose: muted ink on the light surface,
    a hairline frame all round (no colored left border, DESIGN.md rule 7), theme tokens
    only so every color scheme follows. */
 .md-typeset .sc-notice {

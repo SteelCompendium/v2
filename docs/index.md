@@ -10,7 +10,7 @@ _The Draw Steel Compendium is an independent product published under the [DRAW S
 affiliated with MCDM Productions, LLC. DRAW STEEL © 2025 MCDM Productions, LLC._
 
 <div class="sc-notice" role="note" markdown>
-**The Steel Compendium is no longer actively developed.** Thank you to everyone who used it, reported issues, and contributed along the way.
+**AI Disclosure:** Steel Compendium is built with extensive AI assistance: code, documentation, and icons. [Read the AI disclosure](https://steelcompendium.io/ai-disclosure/)
 </div>
 
 ---
